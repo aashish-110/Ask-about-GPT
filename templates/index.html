@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f7f2">
+    <meta name="description" content="Ask about GPT — a grounded AI knowledge assistant for clear, source-backed answers.">
+    <title>Ask about GPT — AI knowledge assistant</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <script src="/static/app.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Ask about GPT home">
+          <span class="brand-mark" aria-hidden="true">✦</span>
+          <span>Ask about GPT</span>
+        </a>
+        <nav class="topnav" aria-label="Main navigation">
+          <a href="#documents">Knowledge base</a>
+          <a href="#how-it-works">How it works</a>
+        </nav>
+        <span class="status"><span class="status-dot"></span> AI knowledge base</span>
+      </header>
+
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">ASK ABOUT GPT</p>
+        <h1 id="page-title">What can I help<br><span>you explore?</span></h1>
+        <p class="intro">Ask anything about ChatGPT’s models, subscriptions, plans, quality, tools, and everyday uses.</p>
+
+        <form class="question-card" id="question-form">
+          <label for="question">What would you like to know?</label>
+          <div class="input-row">
+            <input id="question" name="question" type="text" placeholder="e.g. Can ChatGPT analyze files and images?" autocomplete="off" required>
+            <button id="submit-button" type="submit"><span>Ask question</span><span aria-hidden="true">→</span></button>
+          </div>
+          <p class="input-hint">Ask about these related things</p>
+          <div class="suggestions" aria-label="Sample questions">
+            <button class="suggestion" type="button">What are the different models of ChatGPT?</button>
+            <button class="suggestion" type="button">What plans does ChatGPT offer?</button>
+            <button class="suggestion" type="button">Do ChatGPT subscriptions include API access?</button>
+          </div>
+        </form>
+
+        <section class="answer-card" id="answer-card" aria-live="polite" hidden>
+          <div class="answer-heading"><span class="answer-icon" aria-hidden="true">✦</span><h2>Answer</h2></div>
+          <p class="answer-text" id="answer-text"></p>
+          <details class="source-details"><summary>View retrieved source</summary><p id="source-text"></p></details>
+        </section>
+        <p class="disclaimer">Answers are generated from the indexed notes below. Model availability and capabilities can change over time.</p>
+      </section>
+
+      <section class="documents-section" id="documents" aria-labelledby="documents-title">
+        <div class="section-heading"><div><p class="eyebrow">THE CHATGPT KNOWLEDGE BASE</p><h2 id="documents-title">What this guide covers</h2></div><span class="document-count">11 source notes</span></div>
+        <p class="section-intro">We’ve organized the ChatGPT overview into searchable notes covering models, subscriptions, plans, quality, tools, and practical individual use cases.</p>
+        <div class="document-grid">
+          <article class="document-card"><span class="document-icon">01</span><div><h3>What is ChatGPT?</h3><p>OpenAI’s conversational AI assistant and its main purpose.</p></div></article>
+          <article class="document-card"><span class="document-icon">02</span><div><h3>Sol, Terra &amp; Astra</h3><p>Astra for maximum capability, Sol for complex reasoning, and Terra for balanced everyday work.</p></div></article>
+          <article class="document-card"><span class="document-icon">03</span><div><h3>Fast answers</h3><p>Everyday questions, summaries, and brainstorming.</p></div></article>
+          <article class="document-card"><span class="document-icon">04</span><div><h3>Multimodal tools</h3><p>Files, images, voice, data analysis, and image generation.</p></div></article>
+          <article class="document-card"><span class="document-icon">05</span><div><h3>Creative work</h3><p>Writing, presentations, summaries, and idea generation.</p></div></article>
+          <article class="document-card"><span class="document-icon">06</span><div><h3>Coding support</h3><p>Debugging, tests, explanations, and automation.</p></div></article>
+          <article class="document-card"><span class="document-icon">07</span><div><h3>Learning &amp; research</h3><p>Tutoring, research, data exploration, and decisions.</p></div></article>
+          <article class="document-card"><span class="document-icon">08</span><div><h3>Plans &amp; pricing</h3><p>Free at $0, Plus at $20/month, and Pro at $100 or $200/month.</p></div></article>
+          <article class="document-card"><span class="document-icon">09</span><div><h3>Subscriptions</h3><p>Higher limits and broader features on paid plans.</p></div></article>
+          <article class="document-card"><span class="document-icon">10</span><div><h3>Choosing a model</h3><p>Pick based on speed, reasoning, coding, or tools.</p></div></article>
+          <article class="document-card"><span class="document-icon">11</span><div><h3>ChatGPT vs API</h3><p>App subscriptions and API billing are separate.</p></div></article>
+        </div>
+      </section>
+
+      <section class="how-section" id="how-it-works" aria-labelledby="how-title">
+        <div class="how-copy"><p class="eyebrow">HOW IT WORKS</p><h2 id="how-title">Grounded in the docs.<br><span>Built for clarity.</span></h2><p>Ask about GPT doesn’t claim to know everything. It searches the notes you provide, passes the best-matching context to the answer model, and clearly shows the source used.</p></div>
+        <div class="steps" aria-label="Assistant workflow">
+          <div class="step"><span>01</span><div><strong>Index</strong><p>ChatGPT information is converted into searchable representations.</p></div></div>
+          <div class="step"><span>02</span><div><strong>Retrieve</strong><p>Your question is matched to the most relevant source note.</p></div></div>
+          <div class="step"><span>03</span><div><strong>Answer</strong><p>A concise response is generated from that retrieved context.</p></div></div>
+        </div>
+      </section>
+
+      <footer class="footer">Ask about GPT · A grounded retrieval-augmented generation experience</footer>
+    </main>
+  </body>
+</html>
